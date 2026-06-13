@@ -1,0 +1,100 @@
+{
+  "extensions": [
+    {
+      "id": 1,
+      "image": "../assets/images/logo-devlens.svg",
+      "title": "DevLens",
+      "description": "Quickly inspect page layouts and visualize element boundaries.",
+      "toggle": true,
+      "isRemoved": false
+    },
+    {
+      "id": 2,
+      "image": "/assets/images/logo-style-spy.svg",
+      "title": "StyleSpy",
+      "description": "Instantly analyze and copy CSS from any webpage element.",
+      "toggle": true,
+      "isRemoved": false
+    },
+    {
+      "id": 3,
+      "image": "/assets/images/logo-speed-boost.svg",
+      "title": "SpeedBoost",
+      "description": "Optimizes browser resource usage to accelerate page loading.",
+      "toggle": false,
+      "isRemoved": false
+    },
+    {
+      "id": 4,
+      "image": "/assets/images/logo-json-wizard.svg",
+      "title": "JSONWizard",
+      "description": "Formats, validates, and prettifies JSON responses in-browser.",
+      "toggle": true,
+      "isRemoved": false
+    },
+    {
+      "id": 5,
+      "image": "/assets/images/logo-tab-master-pro.svg",
+      "title": "TabMaster Pro",
+      "description": "Organizes browser tabs into groups and sessions.",
+      "toggle": true,
+      "isRemoved": false
+    },
+    {
+      "id": 6,
+      "image": "/assets/images/logo-viewport-buddy.svg",
+      "title": "ViewportBuddy",
+      "description": "Simulates various screen resolutions directly within the browser.",
+      "toggle": false,
+      "isRemoved": false
+    },
+    {
+      "id": 7,
+      "image": "/assets/images/logo-markup-notes.svg",
+      "title": "Markup Notes",
+      "description": "Enables annotation and notes directly onto webpages for collaborative debugging.",
+      "toggle": true,
+      "isRemoved": false
+    },
+    {
+      "id": 8,
+      "image": "/assets/images/logo-grid-guides.svg",
+      "title": "GridGuides",
+      "description": "Overlay customizable grids and alignment guides on any webpage.",
+      "toggle": false,
+      "isRemoved": false
+    },
+    {
+      "id": 9,
+      "image": "/assets/images/logo-palette-picker.svg",
+      "title": "Palette Picker",
+      "description": "Instantly extracts color palettes from any webpage.",
+      "toggle": true,
+      "isRemoved": false
+    },
+    {
+      "id": 10,
+      "image": "/assets/images/logo-link-checker.svg",
+      "title": "LinkChecker",
+      "description": "Scans and highlights broken links on any page.",
+      "toggle": true,
+      "isRemoved": false
+    },
+    {
+      "id": 11,
+      "image": "/assets/images/logo-dom-snapshot.svg",
+      "title": "DOM Snapshot",
+      "description": "Capture and export DOM structures quickly.",
+      "toggle": false,
+      "isRemoved": false
+    },
+    {
+      "id": 12,
+      "image": "/assets/images/logo-console-plus.svg",
+      "title": "ConsolePlus",
+      "description": "Enhanced developer console with advanced filtering and logging.",
+      "toggle": true,
+      "isRemoved": false
+    }
+  ]
+}
